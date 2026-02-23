@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"my-mcp-server-d9c5d3c3": {
+			"type": "stdio",
+			"command": "bruin",
+			"args": [
+				"mcp"
+			]
+		}
+	},
+	"inputs": []
+}
